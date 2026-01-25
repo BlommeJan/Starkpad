@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/scheme.png" alt="Starkpad Wiring Schematic" width="600"/>
+  <img src="images/main.JPG" alt="Starkpad" width="600"/>
 </p>
 
 <h1 align="center">Starkpad</h1>
@@ -28,10 +28,6 @@
 ## 📖 Overview
 
 **Starkpad** is a physical, open-source hardware interface that transforms a Linux-based touchscreen into a fully customizable virtual keyboard, precision touchpad, and programmable macro deck.
-
-<p align="center">
-  <img src="images/main.JPG" alt="Starkpad Main View" width="600"/>
-</p>
 
 <p align="center">
   <img src="images/top.JPG" alt="Starkpad Top View" width="300"/>
@@ -63,6 +59,10 @@ Built on the **Arduino UNO Q** running Yocto Linux, Starkpad renders its interfa
 ---
 
 ## 🏗️ Architecture
+
+<p align="center">
+  <img src="images/scheme.png" alt="Starkpad Wiring Schematic" width="600"/>
+</p>
 
 ```
 ┌─────────────────┐      ┌─────────────────┐      ┌─────────────────┐      ┌──────────┐

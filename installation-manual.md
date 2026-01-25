@@ -1,5 +1,9 @@
 # Starkpad Installation Manual
 
+<p align="center">
+  <img src="images/main.JPG" alt="Starkpad" width="600"/>
+</p>
+
 This manual provides a step-by-step guide to assembling, flashing, and configuring the **Starkpad** — a Linux-powered touchscreen macro deck that functions as a universal USB keyboard, mouse, and shortcut controller.
 
 ---
@@ -254,6 +258,11 @@ sudo systemctl stop arduino-router
 *> If this is not done, the connection between the Linux Host and the MCU Bridge will fail.*
 
 ### Web Configuration
+
+<p align="center">
+  <img src="images/webui.png" alt="Starkpad Web UI" width="600"/>
+</p>
+
 You can configure macros and layouts via the web interface:
 *   **URL:** `http://starkpad-uno-q.local/`
 *   **Username:** `admin`
