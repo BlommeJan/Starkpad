@@ -93,7 +93,7 @@ Built on the **Arduino UNO Q** running Yocto Linux, Starkpad renders its interfa
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/starkpad.git
+git clone https://github.com/BlommeJan/starkpad.git
 cd starkpad
 
 # 2. Follow the installation guide
@@ -431,5 +431,5 @@ cat /home/arduino/Starkpad/.cursor/debug.log
 ---
 
 <p align="center">
-  <strong>Starkpad</strong> — Research Project 2026
+  <strong>Starkpad</strong> — MCT Research Project 2026
 </p>
