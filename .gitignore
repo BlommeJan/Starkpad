@@ -108,6 +108,11 @@ Starkpad/web-server/__pycache__/
 **/__pycache__/
 *.pyc
 
+# Environment files (secrets!)
+.env
+**/.env
+*.env
+
 # IDE/debug files
 **/.cursor/
 
