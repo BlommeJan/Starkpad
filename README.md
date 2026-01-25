@@ -29,6 +29,19 @@
 
 **Starkpad** is a physical, open-source hardware interface that transforms a Linux-based touchscreen into a fully customizable virtual keyboard, precision touchpad, and programmable macro deck.
 
+<p align="center">
+  <img src="images/main.JPG" alt="Starkpad Main View" width="600"/>
+</p>
+
+<p align="center">
+  <img src="images/top.JPG" alt="Starkpad Top View" width="300"/>
+  <img src="images/top-angle.JPG" alt="Starkpad Top Angle View" width="300"/>
+</p>
+
+<p align="center">
+  <img src="images/side-angle.JPG" alt="Starkpad Side Angle View" width="400"/>
+</p>
+
 Built on the **Arduino UNO Q** running Yocto Linux, Starkpad renders its interface using the [LVGL](https://lvgl.io/) graphics library. It translates user input into a custom serial protocol (**SHIDP**) which is sent to a **Seeed XIAO RP2040** dongle that emulates a standard USB HID device on the target computer.
 
 > 💡 **No drivers required** — works with any PC, Mac, or Linux machine out of the box.
@@ -235,6 +248,10 @@ A grid of **60 programmable buttons** per application.
 ---
 
 ## 🌐 Web Configuration
+
+<p align="center">
+  <img src="images/webui.png" alt="Starkpad Web UI" width="600"/>
+</p>
 
 ### Access
 
