@@ -1,0 +1,37 @@
+[Unit]
+Description=StarkPad Web Configuration UI
+Documentation=https://github.com/your-repo/starkpad
+After=network.target avahi-daemon.service
+Wants=avahi-daemon.service
+
+[Service]
+Type=simple
+User=arduino
+Group=arduino
+WorkingDirectory=/home/arduino/Starkpad/web-server
+
+# Run uvicorn directly on port 80 using Linux capabilities
+ExecStart=/usr/bin/python3 -m uvicorn server:app --host 0.0.0.0 --port 80
+
+# Grant capability to bind to port 80 without root
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/arduino/Starkpad/lv_port_linux/ui-config
+
+# Restart policy
+Restart=on-failure
+RestartSec=5
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=starkpad-webui
+
+[Install]
+WantedBy=multi-user.target

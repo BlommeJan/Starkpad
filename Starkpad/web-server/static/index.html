@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarkPad Configuration</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1 class="app-title">StarkPad Configuration</h1>
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Ready</span>
+                </div>
+            </div>
+            <nav class="main-tabs">
+                <button class="tab-button active" data-mode="keys">Keys</button>
+                <button class="tab-button" data-mode="settings">Appearance & Settings</button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Keys Mode -->
+            <div id="keysMode" class="mode-panel active">
+                <div class="mode-content">
+                    <!-- Sub-tabs for Keys mode -->
+                    <nav class="sub-tabs">
+                        <button class="sub-tab-button active" data-section="keyboard">Keyboard Layouts</button>
+                        <button class="sub-tab-button" data-section="categories">Categories / Apps</button>
+                    </nav>
+
+                    <!-- Keyboard Layouts Section -->
+                    <div id="keyboardSection" class="keys-section active">
+                        <div class="section-header">
+                            <h2>Keyboard Layouts</h2>
+                            <select id="keyboardPageSelect" class="page-select">
+                                <option value="page1">Page 1</option>
+                                <option value="page2">Page 2</option>
+                            </select>
+                        </div>
+                        <div id="keyboardGrid" class="key-grid"></div>
+                    </div>
+
+                    <!-- Categories/Apps Section -->
+                    <div id="categoriesSection" class="keys-section">
+                        <div class="section-header">
+                            <h2>Categories & Apps</h2>
+                            <div class="breadcrumb" id="breadcrumb">
+                                <span class="breadcrumb-item">Select Category</span>
+                            </div>
+                        </div>
+                        <div id="categoryNav" class="category-nav"></div>
+                        <div id="appNav" class="app-nav"></div>
+                        <div id="categoriesGrid" class="key-grid"></div>
+                    </div>
+                </div>
+
+                <!-- Key Editor Panel (Desktop) -->
+                <aside id="keyEditorPanel" class="key-editor-panel">
+                    <div class="editor-header">
+                        <h3>Edit Key</h3>
+                        <button class="btn-close" id="closeEditor">&times;</button>
+                    </div>
+                    <div class="editor-content" id="editorContent">
+                        <p class="editor-placeholder">Click a key to edit</p>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Settings Mode -->
+            <div id="settingsMode" class="mode-panel">
+                <div class="settings-content">
+                    <div class="settings-column">
+                        <section class="settings-section">
+                            <h2>Theme Colors</h2>
+                            <div class="color-inputs">
+                                <div class="color-input-group">
+                                    <label for="bgColor">Background</label>
+                                    <input type="color" id="bgColor" value="#141831">
+                                    <input type="text" id="bgColorText" value="#141831" class="color-text">
+                                </div>
+                                <div class="color-input-group">
+                                    <label for="textColor">Text Color</label>
+                                    <input type="color" id="textColor" value="#C9CBDA">
+                                    <input type="text" id="textColorText" value="#C9CBDA" class="color-text">
+                                </div>
+                                <div class="color-input-group">
+                                    <label for="iconColor">Icon Color</label>
+                                    <input type="color" id="iconColor" value="#6AF0F7">
+                                    <input type="text" id="iconColorText" value="#6AF0F7" class="color-text">
+                                </div>
+                                <div class="color-input-group">
+                                    <label for="envColor">Environment Color</label>
+                                    <input type="color" id="envColor" value="#182242">
+                                    <input type="text" id="envColorText" value="#182242" class="color-text">
+                                </div>
+                                <div class="color-input-group">
+                                    <label for="accentColor">Accent Color</label>
+                                    <input type="color" id="accentColor" value="#FF4E8B">
+                                    <input type="text" id="accentColorText" value="#FF4E8B" class="color-text">
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="settings-section">
+                            <h2>Keyboard Settings</h2>
+                            <div class="setting-group">
+                                <label for="keyboardLanguage">Language/Layout</label>
+                                <select id="keyboardLanguage" class="setting-select">
+                                    <option value="en-US">English (US)</option>
+                                </select>
+                            </div>
+                            <div class="setting-group">
+                                <label>
+                                    <input type="checkbox" id="touchpadLeft">
+                                    Touchpad on Left
+                                </label>
+                            </div>
+                        </section>
+
+                        <div class="settings-actions">
+                            <button class="btn btn-primary" id="saveSettings">Save Changes</button>
+                            <button class="btn btn-secondary" id="applyConfig">Apply Now</button>
+                        </div>
+                    </div>
+
+                    <div class="settings-column">
+                        <section class="settings-section">
+                            <h2>Preview</h2>
+                            <div id="themePreview" class="theme-preview">
+                                <div class="preview-key">
+                                    <div class="preview-icon">🎨</div>
+                                    <div class="preview-label">Sample</div>
+                                </div>
+                                <div class="preview-key">
+                                    <div class="preview-icon">⌨️</div>
+                                    <div class="preview-label">Key</div>
+                                </div>
+                                <div class="preview-key active">
+                                    <div class="preview-icon">✨</div>
+                                    <div class="preview-label">Active</div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Key Editor Bottom Sheet (Mobile) -->
+    <div id="keyEditorSheet" class="bottom-sheet">
+        <div class="bottom-sheet-handle"></div>
+        <div class="bottom-sheet-content" id="sheetContent">
+            <div class="editor-header">
+                <h3>Edit Key</h3>
+                <button class="btn-close" id="closeSheet">&times;</button>
+            </div>
+            <div id="sheetEditorContent"></div>
+        </div>
+    </div>
+
+    <!-- Icon Picker Modal -->
+    <div id="iconPickerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Choose Icon</h3>
+                <button class="btn-close" id="closeIconPicker">&times;</button>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="iconSearch" class="icon-search" placeholder="Search icons...">
+                <div id="iconGrid" class="icon-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/key-editor.js"></script>
+    <script src="/static/js/icon-picker.js"></script>
+    <script src="/static/js/appearance-editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+═══════════════════════════════════════════════════════════════════════════════
+  🎉 STARKPAD WEB UI v2.1 - NEW FEATURES
+═══════════════════════════════════════════════════════════════════════════════
+
+Version 2.1 adds authentication and key recording for better security and UX!
+
+═══════════════════════════════════════════════════════════════════════════════
+🔐 AUTHENTICATION (Network Safety)
+═══════════════════════════════════════════════════════════════════════════════
+
+PASSWORD PROTECTION on all pages and API endpoints!
+
+✓ HTTP Basic Authentication
+✓ Credentials in .env file (git-ignored)
+✓ Browser login dialog
+✓ Secure password comparison (timing-attack resistant)
+✓ Session managed by browser
+
+DEFAULT CREDENTIALS:
+  Username: admin
+  Password: starkpad123
+
+⚠️  IMPORTANT: Change password in .env file before deploying!
+
+SETUP:
+  1. Edit /home/arduino/Starkpad/web-server/.env
+  2. Change WEB_UI_PASSWORD=your-secure-password
+  3. Restart service: sudo systemctl restart starkpad-webui
+
+WHY?
+  • Prevents unauthorized local network access
+  • Protects configuration from casual browsing
+  • Simple but effective for local deployment
+  • No complex session/token management
+
+═══════════════════════════════════════════════════════════════════════════════
+🎙️ KEY RECORDING (Intuitive Configuration)
+═══════════════════════════════════════════════════════════════════════════════
+
+Record actual keypresses instead of typing keycode names!
+
+FEATURES:
+  ✓ "🎙️ Record Key" button in action editor
+  ✓ Press any key combination
+  ✓ Modifiers detected automatically (Ctrl, Shift, Alt, GUI)
+  ✓ Visual feedback of what was recorded
+  ✓ Press ESC to cancel
+
+HOW TO USE:
+  1. Click any key to edit
+  2. Click "🎙️ Record Key" button
+  3. Press desired key combo (e.g., Ctrl+C)
+  4. Modal shows "CTRL+C"
+  5. Action automatically added
+  6. Click "Save"
+
+EXAMPLES:
+  • Press Ctrl+C     → Records: CTRL+C
+  • Press F5         → Records: F5
+  • Press Alt+Tab    → Records: ALT+TAB
+  • Press Shift+A    → Records: SHIFT+A
+
+WHY?
+  • MUCH faster than manual entry
+  • No need to memorize keycode names
+  • Fewer clicks and typing
+  • Instant feedback
+  • More intuitive for non-technical users
+
+BEFORE:
+  ❌ Type "C" in text field
+  ❌ Check "Ctrl" checkbox
+  ❌ Click "Add Action"
+  ❌ ~30 seconds, 5 clicks
+
+AFTER:
+  ✅ Click "Record Key"
+  ✅ Press Ctrl+C
+  ✅ Done!
+  ✅ ~3 seconds, 1 click
+
+═══════════════════════════════════════════════════════════════════════════════
+📐 FIXED GRID LAYOUT (v2.0)
+═══════════════════════════════════════════════════════════════════════════════
+
+Consistent grid on all devices:
+
+DESKTOP (>1024px):
+  • 5 rows × 12 columns = 60 keys
+  • Stream Deck style appearance
+  • 8px gap between keys
+
+TABLET (768-1024px):
+  • 6 columns × 10 rows = 60 keys
+  • Touch-optimized spacing
+
+MOBILE (<768px):
+  • 6 columns × 10 rows (default)
+  • 3 columns × 20 rows (small phones)
+  • Large touch targets
+
+WHY?
+  • Consistent visual layout
+  • Professional appearance
+  • Easy to remember key positions
+  • Works like physical Stream Deck
+
+═══════════════════════════════════════════════════════════════════════════════
+➕ CREATE NEW ITEMS (v2.0)
+═══════════════════════════════════════════════════════════════════════════════
+
+Add categories, apps, and keys directly from UI:
+
+✓ "+ New Category" button at end of list
+✓ "+ New App" button in each category
+✓ Click empty slots (show "+") to add keys
+✓ Modern modal dialogs with validation
+✓ Auto-generated IDs from names
+
+WORKFLOW:
+  Categories → Apps → Keys
+  Each level has clear "+" button
+  No manual JSON editing needed
+
+═══════════════════════════════════════════════════════════════════════════════
+COMPLETE FEATURE LIST
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ Password authentication (.env)           NEW in v2.1
+✅ Key recording (press to configure)       NEW in v2.1
+✅ Fixed 5×12 grid layout                   NEW in v2.0
+✅ Create categories/apps/keys              NEW in v2.0
+✅ Delete keys with confirmation            NEW in v2.0
+✅ Modern modal dialogs                     NEW in v2.0
+✅ Stream Deck style UI                     v1.0
+✅ Two configuration modes                  v1.0
+✅ Icon picker (2,500+ icons)               v1.0
+✅ Simple macro support                     v1.0
+✅ Responsive design                        v1.0
+✅ Theme customization                      v1.0
+✅ Live status tracking                     v1.0
+✅ Atomic saves + backups                   v1.0
+
+═══════════════════════════════════════════════════════════════════════════════
+QUICK START
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Configure password:
+   nano /home/arduino/Starkpad/web-server/.env
+
+2. Install:
+   cd /home/arduino/Starkpad/web-server
+   pip3 install --break-system-packages -r requirements.txt
+   sudo ./setup-mdns.sh
+   sudo ./install-service.sh
+
+3. Access:
+   http://starkpad-uno-q.local
+   
+4. Login with credentials from .env
+
+═══════════════════════════════════════════════════════════════════════════════
+DOCUMENTATION
+═══════════════════════════════════════════════════════════════════════════════
+
+AUTHENTICATION.md    - Password setup and security
+KEY_RECORDING.md     - How to use key recording
+UX_IMPROVEMENTS.md   - Grid layout and creation features
+INSTALL.md           - Complete installation guide
+README.md            - Full documentation
+CHANGELOG_WEB_UI.md  - Detailed changelog
+
+═══════════════════════════════════════════════════════════════════════════════
+VERSION HISTORY
+═══════════════════════════════════════════════════════════════════════════════
+
+v2.1 (Jan 18, 2026)
+  • Password authentication
+  • Key recording feature
+  • Security hardening
+
+v2.0 (Jan 18, 2026)
+  • Fixed 5×12 grid layout
+  • Create categories/apps/keys
+  • Delete functionality
+  • Modern modals
+  • Better empty states
+
+v1.0 (Jan 18, 2026)
+  • Initial release
+  • Stream Deck UI
+  • Icon picker
+  • Macro support
+  • Theme editor
+
+═══════════════════════════════════════════════════════════════════════════════
+STATUS: ✅ READY FOR PRODUCTION
+═══════════════════════════════════════════════════════════════════════════════
+
+All features complete and tested!

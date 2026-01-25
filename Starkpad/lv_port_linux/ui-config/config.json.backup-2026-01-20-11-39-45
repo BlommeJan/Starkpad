@@ -1,0 +1,1469 @@
+{
+  "settings": {
+    "theme": {
+      "bg": {
+        "type": "color",
+        "value": "#ced1e3"
+      },
+      "text_color": "#303450",
+      "icon_color": "#484c4c",
+      "env_color": "#9d9fa4",
+      "accent_color": "#b2d2be"
+    },
+    "keyboard": {
+      "language": "en-US",
+      "touchpad_side_left": false
+    }
+  },
+  "categories": [
+    {
+      "id": "design",
+      "label": "Design",
+      "icon": "palette",
+      "apps": [
+        {
+          "id": "figma",
+          "label": "Figma",
+          "icon": "figma",
+          "keys": [
+            {
+              "name": "Esc",
+              "icon": "circle-xmark",
+              "shortcut": {
+                "t": "key",
+                "k": "ESC"
+              }
+            },
+            {
+              "name": "Move",
+              "icon": "arrow-pointer",
+              "shortcut": {
+                "t": "key",
+                "k": "V"
+              }
+            },
+            null,
+            {
+              "name": "Search",
+              "icon": "magnifying-glass",
+              "shortcut": {
+                "t": "key",
+                "k": "SLASH",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "UI",
+              "icon": "eye-slash",
+              "shortcut": {
+                "t": "key",
+                "k": "BACKSLASH",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Outl",
+              "icon": "circle-nodes",
+              "shortcut": {
+                "t": "key",
+                "k": "O",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Grid",
+              "icon": "table-cells",
+              "shortcut": {
+                "t": "key",
+                "k": "G",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Fit",
+              "icon": "compress",
+              "shortcut": {
+                "t": "key",
+                "k": "1",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Sel",
+              "icon": "expand",
+              "shortcut": {
+                "t": "key",
+                "k": "2",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "100%",
+              "icon": "maximize",
+              "shortcut": {
+                "t": "key",
+                "k": "0",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Zoom",
+              "icon": "magnifying-glass-plus",
+              "shortcut": {
+                "t": "key",
+                "k": "Z"
+              }
+            },
+            {
+              "name": "Frame",
+              "icon": "border-all",
+              "shortcut": {
+                "t": "key",
+                "k": "F"
+              }
+            },
+            {
+              "name": "Text",
+              "icon": "t",
+              "shortcut": {
+                "t": "key",
+                "k": "T"
+              }
+            },
+            null,
+            {
+              "name": "Rect",
+              "icon": "square",
+              "shortcut": {
+                "t": "key",
+                "k": "R"
+              }
+            },
+            {
+              "name": "Oval",
+              "icon": "circle",
+              "shortcut": {
+                "t": "key",
+                "k": "O"
+              }
+            },
+            {
+              "name": "Line",
+              "icon": "minus",
+              "shortcut": {
+                "t": "key",
+                "k": "L"
+              }
+            },
+            {
+              "name": "Pen",
+              "icon": "pen-nib",
+              "shortcut": {
+                "t": "key",
+                "k": "P"
+              }
+            },
+            {
+              "name": "Draw",
+              "icon": "pencil",
+              "shortcut": {
+                "t": "key",
+                "k": "P",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Pick",
+              "icon": "eyedropper",
+              "shortcut": {
+                "t": "key",
+                "k": "I"
+              }
+            },
+            {
+              "name": "Scale",
+              "icon": "up-right-and-down-left-from-center",
+              "shortcut": {
+                "t": "key",
+                "k": "K"
+              }
+            },
+            {
+              "name": "Com",
+              "icon": "comment",
+              "shortcut": {
+                "t": "key",
+                "k": "C"
+              }
+            },
+            {
+              "name": "+Auto",
+              "icon": "layer-group",
+              "shortcut": {
+                "t": "key",
+                "k": "A",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "-Auto",
+              "icon": "layer-group",
+              "shortcut": {
+                "t": "key",
+                "k": "A",
+                "m": [
+                  "ALT",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Comp",
+              "icon": "cubes",
+              "shortcut": {
+                "t": "key",
+                "k": "K",
+                "m": [
+                  "CTRL",
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Detach",
+              "icon": "cube",
+              "shortcut": {
+                "t": "key",
+                "k": "B",
+                "m": [
+                  "CTRL",
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Asset",
+              "icon": "box-open",
+              "shortcut": {
+                "t": "key",
+                "k": "O",
+                "m": [
+                  "CTRL",
+                  "ALT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Dupe",
+              "icon": "copy",
+              "shortcut": {
+                "t": "key",
+                "k": "D",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Rename",
+              "icon": "pen-to-square",
+              "shortcut": {
+                "t": "key",
+                "k": "R",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Down",
+              "icon": "arrow-down",
+              "shortcut": {
+                "t": "key",
+                "k": "ENTER"
+              }
+            },
+            {
+              "name": "Up",
+              "icon": "arrow-up-long",
+              "shortcut": {
+                "t": "key",
+                "k": "ENTER",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Group",
+              "icon": "object-group",
+              "shortcut": {
+                "t": "key",
+                "k": "G",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "UnGrp",
+              "icon": "object-ungroup",
+              "shortcut": {
+                "t": "key",
+                "k": "G",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Back",
+              "icon": "backward-step",
+              "shortcut": {
+                "t": "key",
+                "k": "LEFT_BRACKET",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Fwd",
+              "icon": "forward-step",
+              "shortcut": {
+                "t": "key",
+                "k": "RIGHT_BRACKET",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Bottom",
+              "icon": "angles-down",
+              "shortcut": {
+                "t": "key",
+                "k": "LEFT_BRACKET",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Top",
+              "icon": "angles-up",
+              "shortcut": {
+                "t": "key",
+                "k": "RIGHT_BRACKET",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Flip H",
+              "icon": "arrows-left-right",
+              "shortcut": {
+                "t": "key",
+                "k": "H",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Flip V",
+              "icon": "arrows-up-down",
+              "shortcut": {
+                "t": "key",
+                "k": "V",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "C-Style",
+              "icon": "clone",
+              "shortcut": {
+                "t": "key",
+                "k": "C",
+                "m": [
+                  "CTRL",
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "P-Style",
+              "icon": "paste",
+              "shortcut": {
+                "t": "key",
+                "k": "V",
+                "m": [
+                  "CTRL",
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Union",
+              "icon": "layer-group",
+              "shortcut": {
+                "t": "key",
+                "k": "U",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Sub",
+              "icon": "minus",
+              "shortcut": {
+                "t": "key",
+                "k": "S",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Int",
+              "icon": "square-full",
+              "shortcut": {
+                "t": "key",
+                "k": "I",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Excl",
+              "icon": "object-group",
+              "shortcut": {
+                "t": "key",
+                "k": "E",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Mask",
+              "icon": "circle-half-stroke",
+              "shortcut": {
+                "t": "key",
+                "k": "M",
+                "m": [
+                  "CTRL",
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Flat",
+              "icon": "layer-group",
+              "shortcut": {
+                "t": "key",
+                "k": "E",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Path",
+              "icon": "bezier-curve",
+              "shortcut": {
+                "t": "key",
+                "k": "P",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Img",
+              "icon": "image",
+              "shortcut": {
+                "t": "key",
+                "k": "K",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Exp",
+              "icon": "download",
+              "shortcut": {
+                "t": "key",
+                "k": "E",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Copy",
+              "icon": "copy",
+              "shortcut": {
+                "t": "key",
+                "k": "C",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "blender",
+          "label": "Blender",
+          "icon": "cube",
+          "keys": [
+            {
+              "name": "Search",
+              "icon": "magnifying-glass",
+              "shortcut": {
+                "t": "key",
+                "k": "F3"
+              }
+            },
+            {
+              "name": "Tools",
+              "icon": "toolbox",
+              "shortcut": {
+                "t": "key",
+                "k": "T"
+              }
+            },
+            {
+              "name": "Props",
+              "icon": "sliders",
+              "shortcut": {
+                "t": "key",
+                "k": "N"
+              }
+            },
+            null,
+            {
+              "name": "Wire",
+              "icon": "border-none",
+              "shortcut": {
+                "t": "key",
+                "k": "Z",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Solid",
+              "icon": "cube",
+              "shortcut": {
+                "t": "key",
+                "k": "Z"
+              }
+            },
+            {
+              "name": "Render",
+              "icon": "image",
+              "shortcut": {
+                "t": "key",
+                "k": "Z",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Top",
+              "icon": "arrow-up",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_7"
+              }
+            },
+            {
+              "name": "Front",
+              "icon": "arrow-down",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_1"
+              }
+            },
+            {
+              "name": "Side",
+              "icon": "arrow-right",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_3"
+              }
+            },
+            {
+              "name": "Cam",
+              "icon": "video",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_0"
+              }
+            },
+            {
+              "name": "Object",
+              "icon": "shapes",
+              "shortcut": {
+                "t": "key",
+                "k": "TAB",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Edit",
+              "icon": "pen-ruler",
+              "shortcut": {
+                "t": "key",
+                "k": "TAB"
+              }
+            },
+            null,
+            {
+              "name": "Move",
+              "icon": "arrows-up-down-left-right",
+              "shortcut": {
+                "t": "key",
+                "k": "G"
+              }
+            },
+            {
+              "name": "Rotate",
+              "icon": "rotate",
+              "shortcut": {
+                "t": "key",
+                "k": "R"
+              }
+            },
+            {
+              "name": "Scale",
+              "icon": "maximize",
+              "shortcut": {
+                "t": "key",
+                "k": "S"
+              }
+            },
+            null,
+            {
+              "name": "X-Ray",
+              "icon": "layer-group",
+              "shortcut": {
+                "t": "key",
+                "k": "Z",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Ortho",
+              "icon": "table-cells",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_5"
+              }
+            },
+            {
+              "name": "Focus",
+              "icon": "crosshairs",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_PERIOD"
+              }
+            },
+            {
+              "name": "Local",
+              "icon": "slash",
+              "shortcut": {
+                "t": "key",
+                "k": "NUMPAD_DIVIDE"
+              }
+            },
+            null,
+            {
+              "name": "Add",
+              "icon": "plus",
+              "shortcut": {
+                "t": "key",
+                "k": "A",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Delete",
+              "icon": "trash",
+              "shortcut": {
+                "t": "key",
+                "k": "X"
+              }
+            },
+            {
+              "name": "Dupe",
+              "icon": "copy",
+              "shortcut": {
+                "t": "key",
+                "k": "D",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Extrude",
+              "icon": "up-long",
+              "shortcut": {
+                "t": "key",
+                "k": "E"
+              }
+            },
+            {
+              "name": "Inset",
+              "icon": "minimize",
+              "shortcut": {
+                "t": "key",
+                "k": "I"
+              }
+            },
+            {
+              "name": "Bevel",
+              "icon": "vector-polygon",
+              "shortcut": {
+                "t": "key",
+                "k": "B",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Loop",
+              "icon": "lines-leaning",
+              "shortcut": {
+                "t": "key",
+                "k": "R",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Knife",
+              "icon": "scissors",
+              "shortcut": {
+                "t": "key",
+                "k": "K"
+              }
+            },
+            {
+              "name": "Fill",
+              "icon": "fill-drip",
+              "shortcut": {
+                "t": "key",
+                "k": "F"
+              }
+            },
+            null,
+            {
+              "name": "Join",
+              "icon": "link",
+              "shortcut": {
+                "t": "key",
+                "k": "J",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Parent",
+              "icon": "sitemap",
+              "shortcut": {
+                "t": "key",
+                "k": "P",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Clear P",
+              "icon": "link-slash",
+              "shortcut": {
+                "t": "key",
+                "k": "P",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Snap",
+              "icon": "magnet",
+              "shortcut": {
+                "t": "key",
+                "k": "TAB",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Prop Ed",
+              "icon": "circle-dot",
+              "shortcut": {
+                "t": "key",
+                "k": "O"
+              }
+            },
+            null,
+            {
+              "name": "Select A",
+              "icon": "square-check",
+              "shortcut": {
+                "t": "key",
+                "k": "A"
+              }
+            },
+            {
+              "name": "Invert",
+              "icon": "right-left",
+              "shortcut": {
+                "t": "key",
+                "k": "I",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Box",
+              "icon": "square",
+              "shortcut": {
+                "t": "key",
+                "k": "B"
+              }
+            },
+            {
+              "name": "Circle",
+              "icon": "circle-notch",
+              "shortcut": {
+                "t": "key",
+                "k": "C"
+              }
+            },
+            {
+              "name": "Play",
+              "icon": "play",
+              "shortcut": {
+                "t": "key",
+                "k": "SPACE"
+              }
+            },
+            {
+              "name": "Rec",
+              "icon": "circle",
+              "shortcut": {
+                "t": "key",
+                "k": "I"
+              }
+            },
+            null,
+            null,
+            null,
+            {
+              "name": "Render",
+              "icon": "camera",
+              "shortcut": {
+                "t": "key",
+                "k": "F12"
+              }
+            },
+            {
+              "name": "V-Rend",
+              "icon": "film",
+              "shortcut": {
+                "t": "key",
+                "k": "F12",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "label": "Development",
+      "icon": "code",
+      "apps": [
+        {
+          "id": "vscode",
+          "label": "VS Code",
+          "icon": "code",
+          "keys": [
+            {
+              "name": "Cmd",
+              "icon": "terminal",
+              "shortcut": {
+                "t": "key",
+                "k": "P",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "File",
+              "icon": "file",
+              "shortcut": {
+                "t": "key",
+                "k": "P",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Exp",
+              "icon": "folder-tree",
+              "shortcut": {
+                "t": "key",
+                "k": "E",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Srch",
+              "icon": "magnifying-glass",
+              "shortcut": {
+                "t": "key",
+                "k": "F",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Git",
+              "icon": "code-branch",
+              "shortcut": {
+                "t": "key",
+                "k": "G",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Debug",
+              "icon": "bug",
+              "shortcut": {
+                "t": "key",
+                "k": "D",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Ext",
+              "icon": "puzzle-piece",
+              "shortcut": {
+                "t": "key",
+                "k": "X",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Split",
+              "icon": "table-columns",
+              "shortcut": {
+                "t": "key",
+                "k": "BACKSLASH",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Close",
+              "icon": "xmark",
+              "shortcut": {
+                "t": "key",
+                "k": "W",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Reopen",
+              "icon": "rotate-left",
+              "shortcut": {
+                "t": "key",
+                "k": "T",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Cut Line",
+              "icon": "scissors",
+              "shortcut": {
+                "t": "key",
+                "k": "X",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Copy",
+              "icon": "copy",
+              "shortcut": {
+                "t": "key",
+                "k": "C",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Paste",
+              "icon": "paste",
+              "shortcut": {
+                "t": "key",
+                "k": "V",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Mv Up",
+              "icon": "arrow-up",
+              "shortcut": {
+                "t": "key",
+                "k": "UP",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Mv Dn",
+              "icon": "arrow-down",
+              "shortcut": {
+                "t": "key",
+                "k": "DOWN",
+                "m": [
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Dup Up",
+              "icon": "arrows-up-to-line",
+              "shortcut": {
+                "t": "key",
+                "k": "UP",
+                "m": [
+                  "ALT",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Dup Dn",
+              "icon": "arrows-down-to-line",
+              "shortcut": {
+                "t": "key",
+                "k": "DOWN",
+                "m": [
+                  "ALT",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Fold",
+              "icon": "minimize",
+              "shortcut": {
+                "t": "key",
+                "k": "LEFT_BRACKET",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Unfold",
+              "icon": "maximize",
+              "shortcut": {
+                "t": "key",
+                "k": "RIGHT_BRACKET",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Find",
+              "icon": "magnifying-glass",
+              "shortcut": {
+                "t": "key",
+                "k": "F",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Repl",
+              "icon": "eraser",
+              "shortcut": {
+                "t": "key",
+                "k": "H",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Multi",
+              "icon": "i-cursor",
+              "shortcut": {
+                "t": "key",
+                "k": "D",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Undo M",
+              "icon": "rotate-left",
+              "shortcut": {
+                "t": "key",
+                "k": "U",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Skip",
+              "icon": "forward",
+              "shortcut": {
+                "t": "key",
+                "k": "K",
+                "m": [
+                  "CTRL",
+                  "K"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Def",
+              "icon": "book",
+              "shortcut": {
+                "t": "key",
+                "k": "F12"
+              }
+            },
+            {
+              "name": "Ref",
+              "icon": "glasses",
+              "shortcut": {
+                "t": "key",
+                "k": "F12",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Rename",
+              "icon": "pen",
+              "shortcut": {
+                "t": "key",
+                "k": "F2"
+              }
+            },
+            {
+              "name": "Quick",
+              "icon": "lightbulb",
+              "shortcut": {
+                "t": "key",
+                "k": "PERIOD",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Run",
+              "icon": "play",
+              "shortcut": {
+                "t": "key",
+                "k": "F5"
+              }
+            },
+            {
+              "name": "Stop",
+              "icon": "stop",
+              "shortcut": {
+                "t": "key",
+                "k": "F5",
+                "m": [
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Step",
+              "icon": "arrow-right-to-bracket",
+              "shortcut": {
+                "t": "key",
+                "k": "F10"
+              }
+            },
+            {
+              "name": "Into",
+              "icon": "arrow-down",
+              "shortcut": {
+                "t": "key",
+                "k": "F11"
+              }
+            },
+            null,
+            {
+              "name": "Term",
+              "icon": "terminal",
+              "shortcut": {
+                "t": "key",
+                "k": "GRAVE",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "New T",
+              "icon": "plus",
+              "shortcut": {
+                "t": "key",
+                "k": "GRAVE",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Build",
+              "icon": "hammer",
+              "shortcut": {
+                "t": "key",
+                "k": "B",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            {
+              "name": "Prob",
+              "icon": "triangle-exclamation",
+              "shortcut": {
+                "t": "key",
+                "k": "M",
+                "m": [
+                  "CTRL",
+                  "SHIFT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Comment",
+              "icon": "comment-slash",
+              "shortcut": {
+                "t": "key",
+                "k": "SLASH",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Block",
+              "icon": "align-justify",
+              "shortcut": {
+                "t": "key",
+                "k": "A",
+                "m": [
+                  "SHIFT",
+                  "ALT"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Format",
+              "icon": "align-left",
+              "shortcut": {
+                "t": "key",
+                "k": "F",
+                "m": [
+                  "SHIFT",
+                  "ALT"
+                ]
+              }
+            },
+            {
+              "name": "Trim",
+              "icon": "scissors",
+              "shortcut": {
+                "t": "key",
+                "k": "X",
+                "m": [
+                  "CTRL",
+                  "K"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Zen",
+              "icon": "eye",
+              "shortcut": {
+                "t": "key",
+                "k": "Z",
+                "m": [
+                  "CTRL",
+                  "K"
+                ]
+              }
+            },
+            {
+              "name": "Map",
+              "icon": "map",
+              "shortcut": {
+                "t": "key",
+                "k": "M",
+                "m": [
+                  "CTRL",
+                  "K"
+                ]
+              }
+            },
+            null,
+            {
+              "name": "Zoom+",
+              "icon": "magnifying-glass-plus",
+              "shortcut": {
+                "t": "key",
+                "k": "EQUAL",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            },
+            {
+              "name": "Zoom-",
+              "icon": "magnifying-glass-minus",
+              "shortcut": {
+                "t": "key",
+                "k": "MINUS",
+                "m": [
+                  "CTRL"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+# =============================================================================
+# IGNORE EVERYTHING BY DEFAULT
+# =============================================================================
+*
+
+# =============================================================================
+# 📄 ROOT DOCUMENTATION FILES
+# =============================================================================
+!README.md
+!installation-manual.md
+!BOM.md
+!LICENSE
+!INDEX.md
+!.gitignore
+
+# =============================================================================
+# 🧊 3D MODEL
+# =============================================================================
+!starkpad-case-003.stl
+
+# =============================================================================
+# 📁 DIRECTORIES TO UPLOAD
+# =============================================================================
+
+# images/
+!images/
+!images/**
+
+# docs/ (academic documentation)
+!docs/
+!docs/**
+
+# reciever-seeed/ (alternative receiver firmware - excluding build/)
+!reciever-seeed/
+!reciever-seeed/*.ino
+
+# uno-q-mcu/ (alternative bridge firmware)
+!uno-q-mcu/
+!uno-q-mcu/**
+
+# =============================================================================
+# 🔧 STARKPAD/ (CORE PROJECT)
+# =============================================================================
+!Starkpad/
+!Starkpad/build.sh
+
+# Starkpad/docs/ (protocol specs, setup guides, troubleshooting)
+!Starkpad/docs/
+!Starkpad/docs/**
+
+# Starkpad/scripts/ (installation shell scripts)
+!Starkpad/scripts/
+!Starkpad/scripts/**
+
+# Starkpad/shidp_receiver/ (RP2040 receiver firmware)
+!Starkpad/shidp_receiver/
+!Starkpad/shidp_receiver/**
+
+# Starkpad/uno-q-echo/ (MCU bridge firmware)
+!Starkpad/uno-q-echo/
+!Starkpad/uno-q-echo/**
+
+# Starkpad/web-server/ (Python Flask server + static web files)
+!Starkpad/web-server/
+!Starkpad/web-server/**
+# Re-ignore pycache inside web-server
+Starkpad/web-server/__pycache__/
+
+# Starkpad/lv_port_linux/ (need to whitelist path to src/starkpad and ui-config)
+!Starkpad/lv_port_linux/
+!Starkpad/lv_port_linux/CMakeLists.txt
+!Starkpad/lv_port_linux/README.md
+!Starkpad/lv_port_linux/LICENSE
+!Starkpad/lv_port_linux/lv_conf.defaults
+!Starkpad/lv_port_linux/lv_conf.defconfig
+!Starkpad/lv_port_linux/manifest.json
+!Starkpad/lv_port_linux/user_cross_compile_setup.cmake
+
+# Starkpad/lv_port_linux/src/starkpad/ (custom C source files ONLY - not lib/)
+!Starkpad/lv_port_linux/src/
+!Starkpad/lv_port_linux/src/main.c
+!Starkpad/lv_port_linux/src/starkpad/
+!Starkpad/lv_port_linux/src/starkpad/**
+
+# Starkpad/lv_port_linux/ui-config/ (config.json + keyboard layouts)
+!Starkpad/lv_port_linux/ui-config/
+!Starkpad/lv_port_linux/ui-config/**
+
+# Starkpad/lv_port_linux/example/
+!Starkpad/lv_port_linux/example/
+!Starkpad/lv_port_linux/example/**
+
+# =============================================================================
+# ❌ EXPLICITLY IGNORE (safety net)
+# =============================================================================
+# These patterns ensure certain things stay ignored even if a parent is whitelisted
+
+# Build directories
+**/build/
+
+# Git internals
+**/.git/
+
+# External LVGL library (clone separately)
+**/lvgl/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# IDE/debug files
+**/.cursor/
+
+# Assets (icons from separate repo: https://github.com/BlommeJan/fa-free-png-vault)
+**/assets/
+
+# Personal dev notes
+notion/
+research/

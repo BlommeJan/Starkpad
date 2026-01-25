@@ -1,0 +1,972 @@
+{
+  "page1": [
+    {
+      "name": "1",
+      "icon": "1",
+      "action": {
+        "t": "key",
+        "k": "1"
+      }
+    },
+    {
+      "name": "2",
+      "icon": "2",
+      "action": {
+        "t": "key",
+        "k": "2"
+      }
+    },
+    {
+      "name": "3",
+      "icon": "3",
+      "action": {
+        "t": "key",
+        "k": "3"
+      }
+    },
+    {
+      "name": "4",
+      "icon": "4",
+      "action": {
+        "t": "key",
+        "k": "4"
+      }
+    },
+    {
+      "name": "5",
+      "icon": "5",
+      "action": {
+        "t": "key",
+        "k": "5"
+      }
+    },
+    {
+      "name": "6",
+      "icon": "6",
+      "action": {
+        "t": "key",
+        "k": "6"
+      }
+    },
+    {
+      "name": "7",
+      "icon": "7",
+      "action": {
+        "t": "key",
+        "k": "7"
+      }
+    },
+    {
+      "name": "8",
+      "icon": "8",
+      "action": {
+        "t": "key",
+        "k": "8"
+      }
+    },
+    {
+      "name": "9",
+      "icon": "9",
+      "action": {
+        "t": "key",
+        "k": "9"
+      }
+    },
+    {
+      "name": "0",
+      "icon": "0",
+      "action": {
+        "t": "key",
+        "k": "0"
+      }
+    },
+    {
+      "name": "-",
+      "icon": "minus",
+      "action": {
+        "t": "key",
+        "k": "-"
+      }
+    },
+    {
+      "name": "\u232b",
+      "icon": "delete-left",
+      "action": {
+        "t": "key",
+        "k": "BACKSPACE"
+      },
+      "actions": [
+        {
+          "t": "key",
+          "k": "BACKSPACE"
+        }
+      ]
+    },
+    {
+      "name": "Tab",
+      "icon": "indent",
+      "action": {
+        "t": "key",
+        "k": "TAB"
+      }
+    },
+    {
+      "name": "Q",
+      "icon": "q",
+      "action": {
+        "t": "key",
+        "k": "Q"
+      }
+    },
+    {
+      "name": "W",
+      "icon": "w",
+      "action": {
+        "t": "key",
+        "k": "W"
+      }
+    },
+    {
+      "name": "E",
+      "icon": "e",
+      "action": {
+        "t": "key",
+        "k": "E"
+      }
+    },
+    {
+      "name": "R",
+      "icon": "r",
+      "action": {
+        "t": "key",
+        "k": "R"
+      }
+    },
+    {
+      "name": "T",
+      "icon": "t",
+      "action": {
+        "t": "key",
+        "k": "T"
+      }
+    },
+    {
+      "name": "Y",
+      "icon": "y",
+      "action": {
+        "t": "key",
+        "k": "Y"
+      }
+    },
+    {
+      "name": "U",
+      "icon": "u",
+      "action": {
+        "t": "key",
+        "k": "U"
+      }
+    },
+    {
+      "name": "I",
+      "icon": "i",
+      "action": {
+        "t": "key",
+        "k": "I"
+      }
+    },
+    {
+      "name": "O",
+      "icon": "o",
+      "action": {
+        "t": "key",
+        "k": "O"
+      }
+    },
+    {
+      "name": "P",
+      "icon": "p",
+      "action": {
+        "t": "key",
+        "k": "P"
+      }
+    },
+    {
+      "name": "]",
+      "icon": "right-long",
+      "action": {
+        "t": "key",
+        "k": "]"
+      }
+    },
+    {
+      "name": "Esc",
+      "icon": "circle-xmark",
+      "action": {
+        "t": "key",
+        "k": "ESC"
+      }
+    },
+    {
+      "name": "A",
+      "icon": "a",
+      "action": {
+        "t": "key",
+        "k": "A"
+      }
+    },
+    {
+      "name": "S",
+      "icon": "s",
+      "action": {
+        "t": "key",
+        "k": "S"
+      }
+    },
+    {
+      "name": "D",
+      "icon": "d",
+      "action": {
+        "t": "key",
+        "k": "D"
+      }
+    },
+    {
+      "name": "F",
+      "icon": "f",
+      "action": {
+        "t": "key",
+        "k": "F"
+      }
+    },
+    {
+      "name": "G",
+      "icon": "g",
+      "action": {
+        "t": "key",
+        "k": "G"
+      }
+    },
+    {
+      "name": "H",
+      "icon": "h",
+      "action": {
+        "t": "key",
+        "k": "H"
+      }
+    },
+    {
+      "name": "J",
+      "icon": "j",
+      "action": {
+        "t": "key",
+        "k": "J"
+      }
+    },
+    {
+      "name": "K",
+      "icon": "k",
+      "action": {
+        "t": "key",
+        "k": "K"
+      }
+    },
+    {
+      "name": "L",
+      "icon": "l",
+      "action": {
+        "t": "key",
+        "k": "L"
+      }
+    },
+    {
+      "name": ";",
+      "icon": "grip-lines-vertical",
+      "action": {
+        "t": "key",
+        "k": ";"
+      }
+    },
+    {
+      "name": "\u21b5",
+      "icon": "level-down",
+      "action": {
+        "t": "key",
+        "k": "ENTER"
+      }
+    },
+    {
+      "name": "\u21e7",
+      "icon": "arrow-up",
+      "action": {
+        "t": "key",
+        "k": "LSHIFT"
+      }
+    },
+    {
+      "name": "Z",
+      "icon": "z",
+      "action": {
+        "t": "key",
+        "k": "Z"
+      }
+    },
+    {
+      "name": "X",
+      "icon": "x",
+      "action": {
+        "t": "key",
+        "k": "X"
+      }
+    },
+    {
+      "name": "C",
+      "icon": "c",
+      "action": {
+        "t": "key",
+        "k": "C"
+      }
+    },
+    {
+      "name": "V",
+      "icon": "v",
+      "action": {
+        "t": "key",
+        "k": "V"
+      }
+    },
+    {
+      "name": "B",
+      "icon": "b",
+      "action": {
+        "t": "key",
+        "k": "B"
+      }
+    },
+    {
+      "name": "N",
+      "icon": "n",
+      "action": {
+        "t": "key",
+        "k": "N"
+      }
+    },
+    {
+      "name": "M",
+      "icon": "m",
+      "action": {
+        "t": "key",
+        "k": "M"
+      }
+    },
+    {
+      "name": ",",
+      "icon": "less-than",
+      "action": {
+        "t": "key",
+        "k": ","
+      }
+    },
+    {
+      "name": ".",
+      "icon": "greater-than",
+      "action": {
+        "t": "key",
+        "k": "."
+      }
+    },
+    {
+      "name": "/",
+      "icon": "slash",
+      "action": {
+        "t": "key",
+        "k": "/"
+      }
+    },
+    {
+      "name": "'",
+      "icon": "quote-right",
+      "action": {
+        "t": "key",
+        "k": "'"
+      }
+    },
+    {
+      "name": "Ctrl",
+      "icon": "chevron-up",
+      "action": {
+        "t": "key",
+        "k": "LCTRL"
+      }
+    },
+    {
+      "name": "super",
+      "icon": "republican",
+      "action": {
+        "t": "key",
+        "k": "LGUI"
+      }
+    },
+    {
+      "name": "Alt",
+      "icon": "circle",
+      "action": {
+        "t": "key",
+        "k": "LALT"
+      }
+    },
+    {
+      "name": "\u2423",
+      "icon": "arrows-left-right-to-line",
+      "action": {
+        "t": "key",
+        "k": "SPACE"
+      }
+    },
+    {
+      "name": "\u2423",
+      "icon": "arrows-left-right",
+      "action": {
+        "t": "key",
+        "k": "SPACE"
+      }
+    },
+    {
+      "name": "\u2423",
+      "icon": "arrows-left-right",
+      "action": {
+        "t": "key",
+        "k": "SPACE"
+      }
+    },
+    {
+      "name": "AltG",
+      "icon": "circle",
+      "action": {
+        "t": "key",
+        "k": "RALT"
+      }
+    },
+    {
+      "name": "Fn",
+      "icon": "toggle-off",
+      "action": {
+        "t": "layer",
+        "k": "1"
+      }
+    },
+    {
+      "name": "\u2190",
+      "icon": "caret-left",
+      "action": {
+        "t": "key",
+        "k": "LEFT"
+      }
+    },
+    {
+      "name": "\u2193",
+      "icon": "caret-down",
+      "action": {
+        "t": "key",
+        "k": "DOWN"
+      }
+    },
+    {
+      "name": "\u2191",
+      "icon": "caret-up",
+      "action": {
+        "t": "key",
+        "k": "UP"
+      }
+    },
+    {
+      "name": "\u2192",
+      "icon": "caret-right",
+      "action": {
+        "t": "key",
+        "k": "RIGHT"
+      }
+    }
+  ],
+  "page2": [
+    {
+      "name": "F1",
+      "icon": "1",
+      "action": {
+        "t": "key",
+        "k": "F1"
+      }
+    },
+    {
+      "name": "F2",
+      "icon": "2",
+      "action": {
+        "t": "key",
+        "k": "F2"
+      }
+    },
+    {
+      "name": "F3",
+      "icon": "3",
+      "action": {
+        "t": "key",
+        "k": "F3"
+      }
+    },
+    {
+      "name": "F4",
+      "icon": "4",
+      "action": {
+        "t": "key",
+        "k": "F4"
+      }
+    },
+    {
+      "name": "F5",
+      "icon": "5",
+      "action": {
+        "t": "key",
+        "k": "F5"
+      }
+    },
+    {
+      "name": "F6",
+      "icon": "6",
+      "action": {
+        "t": "key",
+        "k": "F6"
+      }
+    },
+    {
+      "name": "F7",
+      "icon": "7",
+      "action": {
+        "t": "key",
+        "k": "F7"
+      }
+    },
+    {
+      "name": "F8",
+      "icon": "8",
+      "action": {
+        "t": "key",
+        "k": "F8"
+      }
+    },
+    {
+      "name": "F9",
+      "icon": "9",
+      "action": {
+        "t": "key",
+        "k": "F9"
+      }
+    },
+    {
+      "name": "F10",
+      "icon": "0",
+      "action": {
+        "t": "key",
+        "k": "F10"
+      }
+    },
+    {
+      "name": "F11",
+      "icon": "minus",
+      "action": {
+        "t": "key",
+        "k": "F11"
+      }
+    },
+    {
+      "name": "F12",
+      "icon": "plus",
+      "action": {
+        "t": "key",
+        "k": "F12"
+      }
+    },
+    {
+      "name": "~",
+      "icon": "wave-square",
+      "action": {
+        "t": "key",
+        "k": "`"
+      }
+    },
+    {
+      "name": "\u2600\u2193",
+      "icon": "sun",
+      "action": {
+        "t": "key",
+        "k": "F14"
+      }
+    },
+    {
+      "name": "\u2600\u2191",
+      "icon": "sun",
+      "action": {
+        "t": "key",
+        "k": "F15"
+      }
+    },
+    {
+      "name": "\u23ee",
+      "icon": "backward-step",
+      "action": {
+        "t": "key",
+        "k": "MEDIA_PREV_TRACK"
+      }
+    },
+    {
+      "name": "\u23ef",
+      "icon": "play",
+      "action": {
+        "t": "key",
+        "k": "MEDIA_PLAY_PAUSE"
+      }
+    },
+    {
+      "name": "\u23ed",
+      "icon": "forward-step",
+      "action": {
+        "t": "key",
+        "k": "MEDIA_NEXT_TRACK"
+      }
+    },
+    {
+      "name": "\ud83d\udd07",
+      "icon": "volume-xmark",
+      "action": {
+        "t": "key",
+        "k": "AUDIO_MUTE"
+      }
+    },
+    {
+      "name": "\ud83d\udd09",
+      "icon": "volume-low",
+      "action": {
+        "t": "key",
+        "k": "AUDIO_VOL_DOWN"
+      }
+    },
+    {
+      "name": "\ud83d\udd0a",
+      "icon": "volume-high",
+      "action": {
+        "t": "key",
+        "k": "AUDIO_VOL_UP"
+      }
+    },
+    {
+      "name": "|",
+      "icon": "grip-lines-vertical",
+      "action": {
+        "t": "key",
+        "k": "|"
+      }
+    },
+    {
+      "name": "\\",
+      "icon": "divide",
+      "action": {
+        "t": "key",
+        "k": "\\"
+      }
+    },
+    {
+      "name": "Del",
+      "icon": "xmark",
+      "action": {
+        "t": "key",
+        "k": "DELETE"
+      }
+    },
+    {
+      "name": "Caps",
+      "icon": "a",
+      "action": {
+        "t": "key",
+        "k": "CAPS"
+      }
+    },
+    {
+      "name": "Home",
+      "icon": "house",
+      "action": {
+        "t": "key",
+        "k": "HOME"
+      }
+    },
+    {
+      "name": "PgUp",
+      "icon": "angle-up",
+      "action": {
+        "t": "key",
+        "k": "PAGE_UP"
+      }
+    },
+    {
+      "name": "PgDn",
+      "icon": "angle-down",
+      "action": {
+        "t": "key",
+        "k": "PAGE_DOWN"
+      }
+    },
+    {
+      "name": "End",
+      "icon": "angles-right",
+      "action": {
+        "t": "key",
+        "k": "END"
+      }
+    },
+    {
+      "name": "```",
+      "icon": "code",
+      "action": {
+        "t": "text",
+        "k": "```"
+      }
+    },
+    {
+      "name": "git",
+      "icon": "github",
+      "action": {
+        "t": "text",
+        "k": "git status"
+      }
+    },
+    {
+      "name": "push",
+      "icon": "cloud-arrow-up",
+      "action": {
+        "t": "text",
+        "k": "git push"
+      }
+    },
+    {
+      "name": "Term",
+      "icon": "terminal",
+      "action": {
+        "t": "key",
+        "k": "LGUI+T"
+      }
+    },
+    {
+      "name": "]",
+      "icon": "right-long",
+      "action": {
+        "t": "key",
+        "k": "]"
+      }
+    },
+    {
+      "name": "*",
+      "icon": "asterisk",
+      "action": {
+        "t": "key",
+        "k": "*"
+      }
+    },
+    {
+      "name": "#",
+      "icon": "hashtag",
+      "action": {
+        "t": "key",
+        "k": "#"
+      }
+    },
+    {
+      "name": "Undo",
+      "icon": "rotate-left",
+      "action": {
+        "t": "key",
+        "k": "LGUI+Z"
+      }
+    },
+    {
+      "name": "Cut",
+      "icon": "scissors",
+      "action": {
+        "t": "key",
+        "k": "LGUI+X"
+      }
+    },
+    {
+      "name": "Copy",
+      "icon": "copy",
+      "action": {
+        "t": "key",
+        "k": "LGUI+C"
+      }
+    },
+    {
+      "name": "Paste",
+      "icon": "paste",
+      "action": {
+        "t": "key",
+        "k": "LGUI+V"
+      }
+    },
+    {
+      "name": "\ud83d\udd0d",
+      "icon": "magnifying-glass",
+      "action": {
+        "t": "key",
+        "k": "LGUI+SPACE"
+      }
+    },
+    {
+      "name": "\ud83d\udcf7",
+      "icon": "camera",
+      "action": {
+        "t": "key",
+        "k": "LGUI+LSHIFT+4"
+      }
+    },
+    {
+      "name": "\ud83d\udd0d+",
+      "icon": "magnifying-glass-plus",
+      "action": {
+        "t": "key",
+        "k": "LGUI+PLUS"
+      }
+    },
+    {
+      "name": "\ud83d\udd0d-",
+      "icon": "magnifying-glass-minus",
+      "action": {
+        "t": "key",
+        "k": "LGUI+MINUS"
+      }
+    },
+    {
+      "name": "Pen",
+      "icon": "pen-nib",
+      "action": {
+        "t": "key",
+        "k": "p"
+      }
+    },
+    {
+      "name": "Move",
+      "icon": "up-down-left-right",
+      "action": {
+        "t": "key",
+        "k": "v"
+      }
+    },
+    {
+      "name": "Text",
+      "icon": "font",
+      "action": {
+        "t": "key",
+        "k": "t"
+      }
+    },
+    {
+      "name": "Ins",
+      "icon": "file-import",
+      "action": {
+        "t": "key",
+        "k": "INSERT"
+      }
+    },
+    {
+      "name": "\u23fb",
+      "icon": "power-off",
+      "action": {
+        "t": "key",
+        "k": "POWER"
+      }
+    },
+    {
+      "name": "\ud83d\udd12",
+      "icon": "lock",
+      "action": {
+        "t": "key",
+        "k": "LGUI+LCTRL+Q"
+      }
+    },
+    {
+      "name": "\u2699",
+      "icon": "gear",
+      "action": {
+        "t": "key",
+        "k": "LGUI+COMMA"
+      }
+    },
+    {
+      "name": "Calc",
+      "icon": "calculator",
+      "action": {
+        "t": "key",
+        "k": "CALC"
+      }
+    },
+    {
+      "name": "\ud83c\udfa4",
+      "icon": "microphone",
+      "action": {
+        "t": "key",
+        "k": "F5"
+      }
+    },
+    {
+      "name": "\ud83d\udc41",
+      "icon": "eye-slash",
+      "action": {
+        "t": "key",
+        "k": "F1"
+      }
+    },
+    {
+      "name": "\ud83d\udda8",
+      "icon": "print",
+      "action": {
+        "t": "key",
+        "k": "LGUI+P"
+      }
+    },
+    {
+      "name": "Fn",
+      "icon": "toggle-on",
+      "action": {
+        "t": "layer",
+        "k": "0"
+      }
+    },
+    {
+      "name": "\u2190",
+      "icon": "arrow-left",
+      "action": {
+        "t": "key",
+        "k": "LEFT"
+      }
+    },
+    {
+      "name": "\u2193",
+      "icon": "arrow-down",
+      "action": {
+        "t": "key",
+        "k": "DOWN"
+      }
+    },
+    {
+      "name": "\u2191",
+      "icon": "arrow-up",
+      "action": {
+        "t": "key",
+        "k": "UP"
+      }
+    },
+    {
+      "name": "\u2192",
+      "icon": "arrow-right",
+      "action": {
+        "t": "key",
+        "k": "RIGHT"
+      }
+    }
+  ]
+}
