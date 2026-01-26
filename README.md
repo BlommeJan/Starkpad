@@ -21,6 +21,7 @@
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"/>
   <img src="https://img.shields.io/badge/Protocol-SHIDP%20v1.1-orange?style=flat-square" alt="Protocol"/>
   <img src="https://img.shields.io/badge/UI-LVGL-lightgrey?style=flat-square" alt="UI Framework"/>
+  <img src="https://img.shields.io/badge/Content–Platform-YouTube-red?style=flat-square" alt="YouTube Video"/>
 </p>
 
 ---
