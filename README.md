@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="images/main.JPG" alt="Starkpad" width="600"/>
 </p>
@@ -167,7 +169,7 @@ starkpad/
 | Field | Values |
 | :--- | :--- |
 | **Types** | `0x01` Keyboard, `0x02` Mouse, `0x03` Media |
-| **Actions** | `0x00` Tap, `0x01` Hold, `0x02` Release |
+| **Actions** | `0x00` Tap, `0x01` Down, `0x02` Up |
 | **Safety** | 80ms watchdog auto-releases all inputs |
 
 ---
